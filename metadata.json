@@ -1,0 +1,6 @@
+{
+  "name": "JobPortal",
+  "description": "A modern, frontend-only job search and recruitment platform with role-based dashboards, interactive applications, analytics, and LocalStorage persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,305 @@
+/* ==========================================================================
+   JobPortal — Dashboard, Listings, Tables & Workspace Layout Styles
+   ========================================================================== */
+
+.jp-page-header {
+  background-color: var(--jp-surface);
+  border-bottom: 1px solid var(--jp-border);
+  padding: 28px 0;
+}
+
+.jp-page-title {
+  font-family: var(--jp-font-display);
+  font-size: 26px;
+  font-weight: 800;
+  margin: 0 0 4px;
+  color: var(--jp-text);
+}
+
+.jp-page-subtitle {
+  font-size: 14.5px;
+  color: var(--jp-text-muted);
+  margin: 0;
+}
+
+/* Jobs Browse Layout */
+.jp-browse-grid {
+  display: grid;
+  grid-template-columns: 272px 1fr;
+  gap: 28px;
+  align-items: start;
+  padding: 32px 0;
+}
+
+@media (max-width: 960px) {
+  .jp-browse-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Dashboard Shell with Sidebar */
+.jp-dash-shell {
+  display: grid;
+  grid-template-columns: 248px 1fr;
+  min-height: calc(100vh - var(--jp-navbar-height));
+  background-color: var(--jp-bg);
+}
+
+@media (max-width: 992px) {
+  .jp-dash-shell {
+    grid-template-columns: 1fr;
+  }
+}
+
+.jp-sidebar {
+  background-color: var(--jp-surface);
+  border-right: 1px solid var(--jp-border);
+  padding: 24px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+@media (max-width: 992px) {
+  .jp-sidebar {
+    border-right: none;
+    border-bottom: 1px solid var(--jp-border);
+    padding: 16px;
+  }
+
+  .jp-sidebar-nav {
+    flex-direction: row !important;
+    overflow-x: auto;
+    padding-bottom: 4px;
+  }
+}
+
+.jp-sidebar-profile {
+  padding: 0 8px 18px;
+  border-bottom: 1px solid var(--jp-border);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.jp-sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.jp-sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: var(--jp-radius-sm);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--jp-text-secondary);
+  text-decoration: none;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: background-color 140ms var(--jp-ease), color 140ms var(--jp-ease);
+}
+
+.jp-sidebar-link:hover {
+  background-color: var(--jp-surface-muted);
+  color: var(--jp-text);
+}
+
+.jp-sidebar-link.active {
+  background-color: var(--jp-primary-soft);
+  color: var(--jp-primary);
+  font-weight: 600;
+}
+
+.jp-dash-main {
+  padding: 32px;
+  min-width: 0;
+}
+
+@media (max-width: 640px) {
+  .jp-dash-main {
+    padding: 20px 16px;
+  }
+}
+
+/* KPI Stat Grid */
+.jp-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+@media (max-width: 1120px) {
+  .jp-kpi-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .jp-kpi-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.jp-kpi-card {
+  background-color: var(--jp-surface);
+  border: 1px solid var(--jp-border);
+  border-radius: var(--jp-radius-md);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.jp-kpi-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--jp-text-muted);
+}
+
+.jp-kpi-value {
+  font-family: var(--jp-font-display);
+  font-size: 30px;
+  font-weight: 800;
+  color: var(--jp-text);
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+
+.jp-kpi-meta {
+  font-size: 12.5px;
+  color: var(--jp-text-muted);
+}
+
+/* Panel Cards */
+.jp-panel {
+  background-color: var(--jp-surface);
+  border: 1px solid var(--jp-border);
+  border-radius: var(--jp-radius-md);
+  overflow: hidden;
+}
+
+.jp-panel-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--jp-border);
+}
+
+.jp-panel-title {
+  font-family: var(--jp-font-display);
+  font-size: 15.5px;
+  font-weight: 700;
+  margin: 0;
+  color: var(--jp-text);
+}
+
+.jp-panel-body {
+  padding: 20px;
+}
+
+/* High-Density Clean Data Table */
+.jp-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.jp-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.5px;
+}
+
+.jp-table th {
+  text-align: left;
+  padding: 11px 16px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--jp-text-muted);
+  background-color: var(--jp-surface-muted);
+  border-bottom: 1px solid var(--jp-border);
+  white-space: nowrap;
+}
+
+.jp-table td {
+  padding: 13px 16px;
+  border-bottom: 1px solid var(--jp-border);
+  color: var(--jp-text-secondary);
+  vertical-align: middle;
+}
+
+.jp-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.jp-table tbody tr:hover {
+  background-color: var(--jp-surface-hover);
+}
+
+.jp-table .num {
+  text-align: right;
+  font-family: var(--jp-font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Job Details Two-Column Layout */
+.jp-details-grid {
+  display: grid;
+  grid-template-columns: 1fr 330px;
+  gap: 28px;
+  align-items: start;
+  padding: 32px 0;
+}
+
+@media (max-width: 960px) {
+  .jp-details-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.jp-details-list {
+  padding-left: 20px;
+  margin: 12px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: var(--jp-text-secondary);
+}
+
+.jp-skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  font-size: 14px;
+  color: var(--jp-text-secondary);
+}
+
+.jp-chart-box {
+  width: 100%;
+  height: 270px;
+}
+
+.jp-activity-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--jp-border);
+  font-size: 13.5px;
+}
+
+.jp-activity-row:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
